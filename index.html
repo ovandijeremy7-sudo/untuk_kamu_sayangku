@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk dede, dari abang</title>
+<meta name="claude:search" content="Kartu ucapan Tahun Baru interaktif dengan foto polaroid yang digantung di tali, surat per slide, penilaian lima bintang, dan kembang api.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="awal">
+<p style="padding:0 20px">SELAMAT TAHUN BARU ADEE🫶🏻, DI BUKAA YAA SURAT NYAA🫶🏻</p>
+<button id="amplop" aria-label="Buka surat"><span class="isi">untuk sayangku 🤍</span><span class="saku"></span><span class="lidah"></span><span class="segel">♥</span></button>
+<small>ketuk amplopnya</small>
+</div>
+<main>
+<h1>Selamat Tahun Baru, sayangku 🤍</h1>
+<div id="tali"></div>
+<p style="font:700 1.25rem 'Shantell Sans',cursive;text-align:center;margin:14px 0">foto favorite menurut akuu🫶🏻</p>
+<div class="surat" id="surat" tabindex="0" aria-live="polite"><p></p></div>
+<nav><button class="t" id="mundur">Kembali</button><span id="hal"></span><button class="t" id="maju">Lanjut</button></nav>
+</main>
+<div id="besar"><img alt="Foto kenangan"><button class="t" id="ganti">Ganti foto</button><button class="t" id="tutup">Tutup</button></div>
+<input type="file" id="pilih" accept="image/*" hidden>
+<canvas></canvas>
+<audio id="lagu" src="audio/LAGUKU.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
